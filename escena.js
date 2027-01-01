@@ -17,7 +17,7 @@
   d.body.classList.add(theme.id);
   var hero = d.getElementById('illustration');
   hero.onerror = function () { hero.style.display = 'none'; };
-  hero.src = './tinta/' + theme.id + '.webp';
+  hero.src = './' + theme.id + '.webp';
   d.getElementById('quote').textContent = theme.frase;
   d.getElementById('author').textContent = theme.autor;
 
