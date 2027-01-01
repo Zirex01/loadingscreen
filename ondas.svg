@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="40" viewBox="0 0 80 40">
+  <defs>
+    <g id="ola" stroke="#54808a" stroke-width="1.15" fill="#030913">
+      <path d="M-40 0a40 40 0 0 1 80 0M-32 0a32 32 0 0 1 64 0M-24 0a24 24 0 0 1 48 0M-16 0a16 16 0 0 1 32 0M-8 0a8 8 0 0 1 16 0"/>
+    </g>
+  </defs>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#ola" x="0" y="20"/><use xlink:href="#ola" x="80" y="20"/>
+    <use xlink:href="#ola" x="40" y="40"/>
+    <use xlink:href="#ola" x="0" y="60"/><use xlink:href="#ola" x="80" y="60"/>
+  </g>
+</svg>
